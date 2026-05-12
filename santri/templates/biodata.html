@@ -1,0 +1,54 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Biodata-santri{% endblock %}
+{% block page_title %}Biodata Santri{% endblock %}
+{% block subtitle %}Informasi Profil{% endblock %}
+
+{% block content %}
+<!-- Biodata Singkat -->
+<article class="card">
+  <h3>📘 Biodata Singkat</h3>
+  <div class="bio-content">
+    <img src="{% static 'images/foto-about.jpg' %}" alt="Foto Santri" class="bio-img">
+  </div>
+
+  <div>
+    Assalamualaikum! Saya adalah siswa HSI Boarding School Purworejo. <br>
+    Saya menyukai belajar teknologi dan ingin menjadi pribadi yang selalu menebar manfaat. <br>
+    Saat ini saya sedang belajar materi HTML & CSS dasar untuk membuat website sederhana.
+  </div>
+</article>
+
+<!-- Hobi -->
+<article class="card">
+  <h3>🏓 Hobi</h3>
+  <ul>
+    <li>Ngoding</li>
+    <li>Berpetualang</li>
+    <li>Olahraga</li>
+  </ul>
+</article>
+
+<!-- Cita-cita -->
+<article class="card">
+  <h3>🎯 Cita-cita</h3>
+  <ol>
+    <li>Programmer</li>
+    <li>Guru Tahfidz</li>
+    <li>Hafidz al-Quran</li>
+    <li>Menjadi orang Yang bermanfaat Bagi Ummat</li>
+  </ol>
+</article>
+
+<!-- Kontak -->
+<article class="card">
+  <h3>📞Kontak</h3>
+  <p>Whatsapp: <strong>0831-6089-1392</strong></p>
+  <p>Telegram: <a href="#">@nuraizy</a></p>
+  <p>Instagram: <a href="#">@nuraizyrasyid</a></p>
+  <p>Email: <a href="mailto:rasyid.nuraizyrasyid@gmail.com">nuraizyrasyid@gmail.com</a></p>
+</article>
+
+
+{% endblock %}

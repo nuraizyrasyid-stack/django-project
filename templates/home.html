@@ -1,0 +1,39 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Beranda - Website Profil Santri{% endblock %}
+{% block page_title %}HSI Boarding School Purworejo{% endblock %}
+{% block subtitle %}Website Profil Sederhana - Kelas X{% endblock %}
+
+{% block content %}
+<!-- Pengantar -->
+<div class="index-container">
+<section class="index-card">
+    <h2 class="index-card-title">Pengantar</h2>
+    <p>
+        Selamat datang di website profil sederhana saya. <br>
+        Situs ini berisi biodata, hobi, dan cita-cita saya sebagai siswa HSI Boarding School Purworejo. <br>
+        Silakan jelajahi tautan navigasi di atas untuk mengenal saya lebih dekat.
+    </p>
+</section>
+
+<!-- Minat Saya -->
+<section class="index-card">
+    <h2 class="index-card-title">Minat Saya</h2>
+    <p>Berikut ini adalah gambar yang menggambarkan minat saya:</p>
+
+    <div class="index-minat">
+        <img src="{% static 'images/foto-about.jpg' %}" alt="Minat Saya" class="index-minat-img">
+        <p>
+            Saya memiliki minat yang besar di <i>bidang teknologi</i> dan pemrograman web.
+            Saya senang mempelajari cara membuat tampilan website yang menarik dan responsif.
+            Selain itu, saya tertarik untuk mengembangkan kemampuan dalam bahasa <b>HTML</b>, <b>CSS</b>, dan
+            <b>JavaScript</b>.
+            Saya ingin menjadi <b><u>web developer</u></b> yang kreatif dan bermanfaat bagi banyak orang.
+            Belajar hal baru dalam dunia digital selalu membuat saya bersemangat.
+        </P>
+    </div>
+
+</section>
+</div>
+{% endblock %}

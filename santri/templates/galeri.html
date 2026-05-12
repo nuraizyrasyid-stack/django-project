@@ -1,0 +1,42 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}Galeri{% endblock %}
+{% block page_title %}Galeri Santri{% endblock %}
+{% block subtitle %}Kumpulan Karya & Dokumentasi{% endblock %}
+
+{% block content %}
+<!-- Bagian Karya Desain -->
+<section class="section-galeri">
+  <h3>🎨 Karya Desain</h3>
+  <div class="galeri-grid">
+    <div class="card-galeri">
+      <img src="{% static 'images/jamil.jpeg' %}" alt="Karya 1">
+      <p>Foto saat belajar bersama di lab komputer.</p>
+    </div>
+    <div class="card-galeri">
+      <img src="{% static 'images/pemandangan.jpeg' %}" alt="Karya 2">
+      <p>Draft awal desain logo profil.</p>
+    </div>
+    <div class="card-galeri">
+      <img src="{% static 'images/keindahan.jpeg' %}" alt="Karya 3">
+      <p>Tampilan hasil coding HTML.</p>
+    </div>
+    <div class="card-galeri">
+      <img src="{% static 'images/pemandangan-1.jpeg' %}" alt="Karya 4">
+      <p>Dokumentasi video singkat di asrama.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Bagian Karya Video -->
+<section class="section-galeri">
+  <h3>🎥 Karya Video</h3>
+  <div class="video-container">
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/JxUV8lQipTE?si=DcGK-LMHiqs0Oue-"
+      title="YouTube video player" frameborder="0"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  </div>
+</section>
+
+{% endblock %}

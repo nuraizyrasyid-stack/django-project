@@ -1,0 +1,38 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Website Santri{% endblock %}</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+
+<body>
+
+    <!-- ========== HEADER INDEX ========== -->
+    <header class="header">
+        <img src="{% static 'images/logo.webp' %}" alt="Logo HSI" class="index-logo">
+        <h1 class="index-judul">{% block page_title %}Website Santri{% endblock %}</h1>
+        <p class="index-subjudul">{% block subtitle %}Profil Digital{% endblock %}</p>
+    </header>
+
+    <nav>
+        <a href="{% url 'home' %}">Beranda</a> |
+        <a href="{% url 'biodata' %}">Biodata</a> |
+        <a href="{% url 'jadwal' %}">Jadwal</a> |
+        <a href="{% url 'galeri' %}">Galeri</a> |
+        <a href="{% url 'feedback' %}">Feedback</a>
+    </nav>
+
+    <!-- ========== KONTEN UTAMA ========== -->
+    <main>
+        {% block content %}
+        {% endblock %}
+    </main>
+
+    
+</body>
+
+</html>
